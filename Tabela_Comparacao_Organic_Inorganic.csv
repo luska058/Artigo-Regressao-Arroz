@@ -1,0 +1,9 @@
+"Sistema","Modelo","R2","RMSE","MAE","MSE","MAPE","MBE"
+"Organic","XGBoost",0.74,4.65,3.68,21.66,10.46,0.295
+"Organic","Random_Forest",0.727,4.77,3.77,22.77,11.03,0.52
+"Organic","SVM_Linear",0.66,5.32,4.02,28.32,11.11,-0.077
+"Organic","Regressao_Linear_Multipla",0.652,5.38,4,28.98,11.07,0.345
+"Inorganic","SVM_Linear",0.621,4.38,3.31,19.2,8.89,0.771
+"Inorganic","Regressao_Linear_Multipla",0.603,4.49,3.4,20.12,9.09,0.933
+"Inorganic","Random_Forest",0.557,4.74,3.9,22.47,10.66,0.632
+"Inorganic","XGBoost",0.535,4.86,4.01,23.58,10.88,0.95
